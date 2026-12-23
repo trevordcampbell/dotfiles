@@ -1,10 +1,10 @@
-# macOS shell and mise setup
+# macOS dotfiles (legacy)
 
-Trevor's current Apple Silicon macOS host setup. Development projects continue to use their devcontainers.
+For new Macs and current shell updates, use [mise-setup](https://github.com/trevordcampbell/mise-setup). For Linux development containers, use [dotfiles-devcontainer](https://github.com/trevordcampbell/dotfiles-devcontainer).
 
-The repository contains the current Zsh and Bash startup files, Powerlevel10k prompt configuration, the global mise configuration, and the daily maintenance script. It declares host CLI tools, desktop applications, complete font packages, Oh My Zsh, and custom plugin/theme repositories.
+This older checkout stores the shell files in `~/.local/share/dotfiles`. Its Zsh shortcuts use the installed `eza` directly. The instructions below apply to this layout.
 
-## Restore on another Mac
+## Restore the legacy layout
 
 Install mise using its official instructions at https://mise.jdx.dev/installing-mise.html and ensure Git is available. Then clone this repository at the configured location:
 

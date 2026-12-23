@@ -103,7 +103,6 @@ run = '"$HOME/.local/bin/mise" -C "$HOME" exec -- python "$HOME/.config/mise/scr
 [bootstrap.repos]
 "~/.local/share/dotfiles" = { url = "https://github.com/trevordcampbell/dotfiles.git", ref = "master" }
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git", ref = "master" }
-"~/.oh-my-zsh/custom/plugins/ls" = { url = "https://github.com/zpm-zsh/ls.git", ref = "master" }
 "~/.oh-my-zsh/custom/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions", ref = "master" }
 "~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git", ref = "master" }
 "~/.oh-my-zsh/custom/plugins/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab", ref = "master" }
